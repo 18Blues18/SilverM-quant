@@ -9,25 +9,24 @@ import json
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
-import tushare as ts
 import akshare as ak
 import baostock as bs
 
 from config.settings import Settings
+from shared.tushare_client import get_tushare_api
 
 
 def check_tushare():
     """检查 tushare 数据源可用性"""
     result = {"available": False, "response_time": None}
     start_time = time.time()
-    
+
     try:
         token = Settings.TUSHARE_TOKEN
         if not token:
             return result
-        
-        ts.set_token(token)
-        pro = ts.pro_api()
+
+        pro = get_tushare_api(token)
         # 调用 stock_basic 接口获取一条数据
         df = pro.stock_basic(exchange='', list_status='L', fields='ts_code,symbol,name,area,industry,list_date')
         

@@ -6,10 +6,10 @@ from pathlib import Path
 from typing import Dict, Any
 import json
 
-# 加载 .env 文件
+# 加载 .env 文件（明确指定路径，避免工作目录不同导致找不到）
 try:
     from dotenv import load_dotenv
-    load_dotenv()
+    load_dotenv(dotenv_path=Path(__file__).parent.parent / '.env', override=True)
 except ImportError:
     pass
 

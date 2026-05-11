@@ -206,18 +206,16 @@ class StockDataAdapter:
         fundamentals = {}
         
         try:
-            import tushare as ts
             from dotenv import load_dotenv
-            
+            from shared.tushare_client import get_tushare_api
+
             load_dotenv()
-            TUSHARE_TOKEN = os.getenv('TUSHARE_TOKEN')
-            
-            if not TUSHARE_TOKEN:
+            if not os.getenv('TUSHARE_TOKEN'):
                 print("TUSHARE_TOKEN未设置，无法获取基本面数据")
                 return fundamentals
-            
+
             # 初始化tushare
-            pro = ts.pro_api(TUSHARE_TOKEN)
+            pro = get_tushare_api()
             
             # 转换股票代码格式 (tushare格式: 600519.SH)
             ts_symbol = self._convert_to_tushare_symbol(symbol)

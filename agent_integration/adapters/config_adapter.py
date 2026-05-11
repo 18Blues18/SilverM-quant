@@ -32,7 +32,7 @@ class ConfigAdapter:
         },
         'deepseek': {
             'provider': 'deepseek',
-            'model': 'deepseek-chat',
+            'model': os.getenv('DEEPSEEK_MODEL', 'deepseek-chat'),
             'temperature': 0.7,
             'max_tokens': 2048,
         }

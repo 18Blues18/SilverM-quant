@@ -3,6 +3,8 @@ MiniMax LLM适配器 - ChatMiniMax模型适配器实现
 """
 import os
 import requests
+import urllib3
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 from typing import List, Dict, Optional, Any, ClassVar
 
 from pydantic import ConfigDict
@@ -83,7 +85,8 @@ class ChatMiniMax(OpenAICompatibleBase):
             url,
             headers=headers,
             json=payload,
-            timeout=self.timeout
+            timeout=self.timeout,
+            verify=False
         )
         response.raise_for_status()
         data = response.json()

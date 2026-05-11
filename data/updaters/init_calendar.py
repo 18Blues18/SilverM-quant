@@ -16,6 +16,7 @@ import duckdb
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 from config.settings import Settings
 from data.fetchers.rate_limiter import tushare_limiter
+from shared.tushare_client import get_tushare_api
 from scripts.log_utils import setup_logger
 
 logger = setup_logger('init_calendar', 'init')
@@ -32,8 +33,7 @@ def ensure_tushare_login() -> bool:
         if not token:
             logger.error("TUSHARE_TOKEN未设置，无法使用tushare数据源")
             return False
-        ts.set_token(token)
-        _tushare_pro = ts.pro_api()
+        _tushare_pro = get_tushare_api(token)
         logger.info("Tushare登录成功")
     return True
 

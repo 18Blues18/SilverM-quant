@@ -20,6 +20,7 @@ import tushare as ts
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
 from data.fetchers.rate_limiter import tushare_limiter
+from shared.tushare_client import get_tushare_api
 
 logger = logging.getLogger(__name__)
 
@@ -67,8 +68,7 @@ class TushareBaseFetcher:
             if not self._token:
                 logger.error("Tushare token未设置，无法初始化API")
                 return False
-            ts.set_token(self._token)
-            self._api = ts.pro_api()
+            self._api = get_tushare_api(self._token)
         return True
     
     def _call_api(

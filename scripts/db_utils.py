@@ -42,13 +42,14 @@ def is_trading_day_tushare(check_date: date = None) -> bool:
         check_date = date.today()
 
     try:
-        import tushare as ts
         token = os.getenv('TUSHARE_TOKEN')
         if not token:
             # 没有token，回退到数据库检查
             return _is_trading_day_by_db(check_date)
 
-        pro = ts.pro_api(token)
+        sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        from shared.tushare_client import get_tushare_api
+        pro = get_tushare_api(token)
         df = pro.trade_cal(
             exchange='SSE',
             start_date=check_date.strftime('%Y%m%d'),

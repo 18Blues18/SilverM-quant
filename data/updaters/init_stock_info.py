@@ -19,9 +19,8 @@ DB_PATH = os.path.join(PROJECT_ROOT, 'data', 'Astock3.duckdb')
 def get_tushare_api():
     """获取tushare pro API"""
     try:
-        import tushare as ts
-        pro = ts.pro_api(os.environ.get('TUSHARE_TOKEN', ''))
-        return pro
+        from shared.tushare_client import get_tushare_api as _get_api
+        return _get_api()
     except Exception as e:
         logger.error(f"tushare登录失败: {e}")
         return None

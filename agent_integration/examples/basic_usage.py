@@ -17,15 +17,15 @@ def main():
     print("基础用法示例 - 单股票分析")
     print("=" * 60)
     
-    # 创建LLM适配器
-    # 注意: 需要设置 DEEPSEEK_API_KEY 环境变量
-    api_key = os.environ.get('DEEPSEEK_API_KEY', 'your_api_key_here')
-    
+    # 创建LLM适配器，通过 LLM_PROVIDER 环境变量切换（默认 deepseek）
+    from agent_integration.adapters.config_adapter import ConfigAdapter
+    llm_config = ConfigAdapter().get_llm_config()
+
     try:
         llm = create_llm_by_provider(
-            provider='deepseek',
-            model='deepseek-chat',
-            api_key=api_key
+            provider=llm_config['provider'],
+            model=llm_config['model'],
+            api_key=llm_config.get('api_key')
         )
         print("✓ LLM适配器创建成功")
     except Exception as e:

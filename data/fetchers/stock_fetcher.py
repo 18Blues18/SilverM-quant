@@ -69,8 +69,8 @@ class StockFetcher:
             if not token:
                 logger.warning("TUSHARE_TOKEN未设置，无法使用tushare数据源")
                 return False
-            ts.set_token(token)
-            self._tushare_pro = ts.pro_api()
+            from shared.tushare_client import get_tushare_api
+            self._tushare_pro = get_tushare_api(token)
         return True
     
     def _safe_call(self, func, *args, **kwargs):

@@ -22,7 +22,7 @@ def create_llm_with_fallback():
         from agent_integration.adapters.config_adapter import ConfigAdapter
         
         config = ConfigAdapter()
-        llm_config = config.get_llm_config(provider='minimax')
+        llm_config = config.get_llm_config()
         
         llm = create_llm_by_provider(
             provider=llm_config.get('provider', 'minimax'),

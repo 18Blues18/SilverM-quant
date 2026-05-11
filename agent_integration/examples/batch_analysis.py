@@ -38,13 +38,14 @@ def analyze_batch(
     if trade_date is None:
         trade_date = datetime.now().strftime('%Y-%m-%d')
     
-    api_key = os.environ.get('DEEPSEEK_API_KEY', os.environ.get('DEEPSEEK_API_KEY', ''))
-    
+    from agent_integration.adapters.config_adapter import ConfigAdapter
+    llm_config = ConfigAdapter().get_llm_config()
+
     try:
         llm = create_llm_by_provider(
-            provider='deepseek',
-            model='deepseek-chat',
-            api_key=api_key
+            provider=llm_config['provider'],
+            model=llm_config['model'],
+            api_key=llm_config.get('api_key')
         )
     except Exception as e:
         print(f"LLM创建失败: {e}")
