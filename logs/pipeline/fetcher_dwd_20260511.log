@@ -1,0 +1,197 @@
+2026-05-11 17:10:27 [INFO] fetcher_dwd: DWD表检查完成
+2026-05-11 17:10:27 [INFO] fetcher_dwd: DWDFetcher初始化完成, source=tushare
+2026-05-11 17:10:27 [INFO] fetcher_dwd: 开始更新日线数据: 20250101 ~ 20260511
+2026-05-11 17:10:57 [INFO] fetcher_dwd: DWD表检查完成
+2026-05-11 17:10:57 [INFO] fetcher_dwd: DWDFetcher初始化完成, source=tushare
+2026-05-11 17:10:57 [INFO] fetcher_dwd: 开始更新日线数据: 20250101 ~ 20260511
+2026-05-11 17:55:36 [INFO] fetcher_dwd: DWD表检查完成
+2026-05-11 17:55:36 [INFO] fetcher_dwd: DWDFetcher初始化完成, source=tushare
+2026-05-11 17:55:36 [INFO] fetcher_dwd: 开始更新日线数据: 20250101 ~ 20260511
+2026-05-11 18:04:55 [INFO] fetcher_dwd: DWD表检查完成
+2026-05-11 18:04:55 [INFO] fetcher_dwd: DWDFetcher初始化完成, source=tushare
+2026-05-11 18:04:55 [INFO] fetcher_dwd: 开始更新日线数据: 20250101 ~ 20260511
+2026-05-11 18:05:06 [INFO] fetcher_dwd: 日线更新进度: 10/324
+2026-05-11 18:05:16 [INFO] fetcher_dwd: 日线更新进度: 20/324
+2026-05-11 18:05:29 [INFO] fetcher_dwd: 日线更新进度: 30/324
+2026-05-11 18:05:45 [INFO] fetcher_dwd: 日线更新进度: 40/324
+2026-05-11 18:05:59 [INFO] fetcher_dwd: 日线更新进度: 50/324
+2026-05-11 18:06:19 [INFO] fetcher_dwd: 日线更新进度: 60/324
+2026-05-11 18:06:31 [INFO] fetcher_dwd: 日线更新进度: 70/324
+2026-05-11 18:06:42 [INFO] fetcher_dwd: 日线更新进度: 80/324
+2026-05-11 18:06:54 [INFO] fetcher_dwd: 日线更新进度: 90/324
+2026-05-11 18:07:06 [INFO] fetcher_dwd: 日线更新进度: 100/324
+2026-05-11 18:07:17 [INFO] fetcher_dwd: 日线更新进度: 110/324
+2026-05-11 18:07:28 [INFO] fetcher_dwd: 日线更新进度: 120/324
+2026-05-11 18:07:39 [INFO] fetcher_dwd: 日线更新进度: 130/324
+2026-05-11 18:07:52 [INFO] fetcher_dwd: 日线更新进度: 140/324
+2026-05-11 18:08:04 [INFO] fetcher_dwd: 日线更新进度: 150/324
+2026-05-11 18:08:16 [INFO] fetcher_dwd: 日线更新进度: 160/324
+2026-05-11 18:08:27 [INFO] fetcher_dwd: 日线更新进度: 170/324
+2026-05-11 18:08:34 [ERROR] fetcher_dwd: 更新日线失败 20250812: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:35 [ERROR] fetcher_dwd: 更新日线失败 20250811: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:37 [ERROR] fetcher_dwd: 更新日线失败 20250808: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:38 [ERROR] fetcher_dwd: 更新日线失败 20250807: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:39 [ERROR] fetcher_dwd: 更新日线失败 20250806: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:40 [ERROR] fetcher_dwd: 更新日线失败 20250805: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:41 [ERROR] fetcher_dwd: 更新日线失败 20250804: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:42 [ERROR] fetcher_dwd: 更新日线失败 20250801: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:43 [ERROR] fetcher_dwd: 更新日线失败 20250731: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:45 [ERROR] fetcher_dwd: 更新日线失败 20250730: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:46 [ERROR] fetcher_dwd: 更新日线失败 20250729: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:47 [ERROR] fetcher_dwd: 更新日线失败 20250728: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:48 [ERROR] fetcher_dwd: 更新日线失败 20250725: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:51 [ERROR] fetcher_dwd: 更新日线失败 20250724: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:52 [ERROR] fetcher_dwd: 更新日线失败 20250723: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:53 [ERROR] fetcher_dwd: 更新日线失败 20250722: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:54 [ERROR] fetcher_dwd: 更新日线失败 20250721: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:55 [ERROR] fetcher_dwd: 更新日线失败 20250718: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:56 [ERROR] fetcher_dwd: 更新日线失败 20250717: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:58 [ERROR] fetcher_dwd: 更新日线失败 20250716: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:08:59 [ERROR] fetcher_dwd: 更新日线失败 20250715: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:00 [ERROR] fetcher_dwd: 更新日线失败 20250714: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:01 [ERROR] fetcher_dwd: 更新日线失败 20250711: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:02 [ERROR] fetcher_dwd: 更新日线失败 20250710: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:03 [ERROR] fetcher_dwd: 更新日线失败 20250709: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:04 [ERROR] fetcher_dwd: 更新日线失败 20250708: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:05 [ERROR] fetcher_dwd: 更新日线失败 20250707: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:06 [ERROR] fetcher_dwd: 更新日线失败 20250704: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:08 [ERROR] fetcher_dwd: 更新日线失败 20250703: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:09 [ERROR] fetcher_dwd: 更新日线失败 20250702: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:11 [ERROR] fetcher_dwd: 更新日线失败 20250701: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:13 [ERROR] fetcher_dwd: 更新日线失败 20250630: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:14 [ERROR] fetcher_dwd: 更新日线失败 20250627: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:15 [ERROR] fetcher_dwd: 更新日线失败 20250626: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:16 [ERROR] fetcher_dwd: 更新日线失败 20250625: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:17 [ERROR] fetcher_dwd: 更新日线失败 20250624: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:19 [ERROR] fetcher_dwd: 更新日线失败 20250623: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:21 [ERROR] fetcher_dwd: 更新日线失败 20250620: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:22 [ERROR] fetcher_dwd: 更新日线失败 20250619: IO Error: Cannot open file "C:\Users\cliao\fin-repo\SilverM-quant\data\Astock3.duckdb": The process cannot access the file because it is being used by another process.
+
+File is already open in 
+C:\Users\cliao\Python\3.10.20\python\python.exe (PID 34760)
+2026-05-11 18:09:28 [INFO] fetcher_dwd: 日线更新进度: 220/324
+2026-05-11 18:09:39 [INFO] fetcher_dwd: 日线更新进度: 230/324
+2026-05-11 18:09:51 [INFO] fetcher_dwd: 日线更新进度: 240/324
+2026-05-11 18:10:02 [INFO] fetcher_dwd: 日线更新进度: 250/324
+2026-05-11 18:10:15 [INFO] fetcher_dwd: 日线更新进度: 260/324
+2026-05-11 18:10:33 [INFO] fetcher_dwd: 日线更新进度: 270/324
+2026-05-11 18:10:47 [INFO] fetcher_dwd: 日线更新进度: 280/324
+2026-05-11 18:11:04 [INFO] fetcher_dwd: 日线更新进度: 290/324
+2026-05-11 18:11:16 [INFO] fetcher_dwd: 日线更新进度: 300/324
+2026-05-11 18:11:28 [INFO] fetcher_dwd: 日线更新进度: 310/324
+2026-05-11 18:11:39 [INFO] fetcher_dwd: 日线更新进度: 320/324
+2026-05-11 18:11:43 [INFO] fetcher_dwd: 日线数据更新完成: 成功285天, 失败39天, 记录1546592条, 耗时408.3秒
